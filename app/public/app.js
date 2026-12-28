@@ -587,11 +587,136 @@
     recompute();
   }
 
+  const PROVIDER_PRESETS = {
+    openai: { url: "https://api.openai.com/v1/chat/completions", model: "gpt-4o-mini" },
+    deepseek: { url: "https://api.deepseek.com/v1/chat/completions", model: "deepseek-chat" },
+    openrouter: { url: "https://openrouter.ai/api/v1/chat/completions", model: "google/gemini-2.5-pro" },
+    siliconflow: { url: "https://api.siliconflow.cn/v1/chat/completions", model: "deepseek-ai/DeepSeek-V3" },
+    gemini: { url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", model: "gemini-2.5-pro" },
+  };
+
+  let syncedModelsCache = [];
+
+  function setConnStatus(kind, html) {
+    const box = $("#connStatusBox");
+    box.className = `conn-status is-${kind}`;
+    box.innerHTML = html;
+    box.classList.remove("is-hidden");
+  }
+
+  function updateMastheadEngineLabel() {
+    const key = localStorage.getItem("hiccai_api_key") || "";
+    const model = localStorage.getItem("hiccai_model") || "";
+    const btn = $("#openSettingsBtn");
+    if (key && model) {
+      btn.textContent = `AI 引擎 · ${model.length > 18 ? model.slice(0, 18) + "…" : model}`;
+    } else if (key) {
+      btn.textContent = "AI 引擎 · 已配置";
+    } else {
+      btn.textContent = "AI 引擎配置";
+    }
+  }
+
+  function renderSyncedModelsList(filterText = "") {
+    const q = filterText.trim().toLowerCase();
+    const list = q
+      ? syncedModelsCache.filter((m) => m.id.toLowerCase().includes(q) || (m.owned_by || "").toLowerCase().includes(q))
+      : syncedModelsCache;
+
+    const dl = $("#syncedModelDatalist");
+    dl.innerHTML = syncedModelsCache.map((m) => `<option value="${esc(m.id)}"></option>`).join("");
+
+    const sel = $("#syncedModelSelect");
+    const current = $("#cfgModel").value.trim();
+    sel.innerHTML = list
+      .map(
+        (m) =>
+          `<option value="${esc(m.id)}" ${m.id === current ? "selected" : ""}>${esc(m.id)}${m.owned_by ? "  (" + esc(m.owned_by) + ")" : ""}</option>`
+      )
+      .join("");
+    $("#syncedModelsCount").textContent = `${list.length} / ${syncedModelsCache.length} 个`;
+    $("#syncedModelsWrap").classList.toggle("is-hidden", syncedModelsCache.length === 0);
+  }
+
+  async function syncLatestModels() {
+    const api_url = $("#cfgApiUrl").value.trim();
+    const api_key = $("#cfgApiKey").value.trim();
+    const btn = $("#syncModelsBtn");
+    btn.disabled = true;
+    btn.textContent = "同步中…";
+    setConnStatus("info", "正在请求上游 <code>/models</code> 拉取最新可用模型列表…");
+    try {
+      const res = await fetch("/api/models", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ api_url, api_key }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "同步失败");
+
+      syncedModelsCache = data.models || [];
+      localStorage.setItem("hiccai_synced_models", JSON.stringify(syncedModelsCache));
+      $("#modelFilterInput").value = "";
+      renderSyncedModelsList("");
+
+      if (syncedModelsCache.length > 0 && !$("#cfgModel").value.trim()) {
+        $("#cfgModel").value = syncedModelsCache[0].id;
+        renderSyncedModelsList("");
+      }
+      setConnStatus(
+        "ok",
+        `<strong>同步成功</strong>：已拉取 <strong>${data.count}</strong> 个最新模型（耗时 ${data.latency_ms}ms）<br />模型端点：<code>${esc(data.models_url)}</code>`
+      );
+      showToast(`已同步 ${data.count} 个最新模型`);
+    } catch (err) {
+      setConnStatus("err", `<strong>同步模型失败</strong><br />${esc(err.message)}`);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "↻ 同步最新模型";
+    }
+  }
+
+  async function testApiConnection() {
+    const api_url = $("#cfgApiUrl").value.trim();
+    const api_key = $("#cfgApiKey").value.trim();
+    const model = $("#cfgModel").value.trim();
+    const btn = $("#testConnBtn");
+    btn.disabled = true;
+    btn.textContent = "连接测试中…";
+    setConnStatus("info", `正在向 <code>${esc(model || "(未填模型)")}</code> 发送极轻量连通探针…`);
+    try {
+      const res = await fetch("/api/test-connection", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ api_url, api_key, model }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "测试连接失败");
+      setConnStatus(
+        "ok",
+        `<strong>✅ 连接通过</strong> · 模型 <code>${esc(data.model)}</code> · 实测延迟 <strong>${data.latency_ms}ms</strong><br />返回预览：<code>${esc(data.reply_preview)}</code>`
+      );
+      showToast(`连接正常 (${data.latency_ms}ms)`);
+    } catch (err) {
+      setConnStatus("err", `<strong>❌ 连接失败</strong><br />${esc(err.message)}`);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "测试连接";
+    }
+  }
+
   // Settings drawer
   function openSettings() {
     $("#cfgApiUrl").value = localStorage.getItem("hiccai_api_url") || "https://api.openai.com/v1/chat/completions";
     $("#cfgModel").value = localStorage.getItem("hiccai_model") || "gpt-4o-mini";
     $("#cfgApiKey").value = localStorage.getItem("hiccai_api_key") || "";
+    try {
+      syncedModelsCache = JSON.parse(localStorage.getItem("hiccai_synced_models") || "[]");
+    } catch {
+      syncedModelsCache = [];
+    }
+    renderSyncedModelsList("");
+    $("#connStatusBox").classList.add("is-hidden");
     $("#settingsOverlay").classList.remove("is-hidden");
     $("#settingsOverlay").setAttribute("aria-hidden", "false");
   }
@@ -715,9 +840,26 @@
       localStorage.setItem("hiccai_api_url", $("#cfgApiUrl").value.trim());
       localStorage.setItem("hiccai_model", $("#cfgModel").value.trim());
       localStorage.setItem("hiccai_api_key", $("#cfgApiKey").value.trim());
+      updateMastheadEngineLabel();
       closeSettings();
       showToast("API 配置已保存至本地浏览器");
     });
+    $("#syncModelsBtn").addEventListener("click", syncLatestModels);
+    $("#testConnBtn").addEventListener("click", testApiConnection);
+    $("#modelFilterInput").addEventListener("input", (e) => renderSyncedModelsList(e.target.value));
+    $("#syncedModelSelect").addEventListener("change", (e) => {
+      if (e.target.value) $("#cfgModel").value = e.target.value;
+    });
+    $$("[data-provider]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PROVIDER_PRESETS[btn.dataset.provider];
+        if (!p) return;
+        $("#cfgApiUrl").value = p.url;
+        $("#cfgModel").value = p.model;
+        showToast(`已切换为 ${btn.textContent} 端点`);
+      });
+    });
+    updateMastheadEngineLabel();
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") { closeDossier(); closeSettings(); }
     });

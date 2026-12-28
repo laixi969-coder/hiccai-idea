@@ -298,21 +298,49 @@
       </div>
       <div class="drawer-body">
         <h2 class="drawer-title">实时 AI 生成引擎配置</h2>
-        <p class="lead-note">支持任意 OpenAI 兼容接口（OpenAI / DeepSeek / OpenRouter / SiliconFlow / Gemini 兼容端点）。密钥仅存在你的本地浏览器，服务端不落盘。不填 Key 也可完整使用碰撞引擎、复制超级 Prompt、66 案拆解、47 算子混搭与死词扫描。</p>
+        <p class="lead-note">支持任意 OpenAI 兼容接口（可填 Base URL 或完整 <code>/v1/chat/completions</code>）。密钥仅存在你的本地浏览器，服务端不落盘。</p>
+
+        <div class="preset-row" style="margin-bottom:14px">
+          <span class="micro-label">快速填入服务商端点：</span>
+          <button type="button" class="chip-btn" data-provider="openai">OpenAI</button>
+          <button type="button" class="chip-btn" data-provider="deepseek">DeepSeek</button>
+          <button type="button" class="chip-btn" data-provider="openrouter">OpenRouter</button>
+          <button type="button" class="chip-btn" data-provider="siliconflow">硅基流动</button>
+          <button type="button" class="chip-btn" data-provider="gemini">Gemini 兼容</button>
+        </div>
+
         <div class="brief-form">
           <label class="field">
-            <span class="field-label">API Endpoint URL</span>
-            <input id="cfgApiUrl" type="url" placeholder="https://api.openai.com/v1/chat/completions" />
-          </label>
-          <label class="field">
-            <span class="field-label">Model 名称</span>
-            <input id="cfgModel" type="text" placeholder="gpt-4o-mini / deepseek-chat / gemini-2.5-pro" />
+            <span class="field-label">API Base URL / Endpoint</span>
+            <input id="cfgApiUrl" type="url" placeholder="https://api.openai.com/v1 或完整 chat/completions 地址" />
           </label>
           <label class="field">
             <span class="field-label">API Key</span>
-            <input id="cfgApiKey" type="password" placeholder="sk-..." />
+            <input id="cfgApiKey" type="password" placeholder="sk-..." autocomplete="off" />
           </label>
-          <button id="saveSettingsBtn" type="button" class="btn-primary">保存到本地浏览器</button>
+
+          <div class="field">
+            <div class="field-head-inline">
+              <span class="field-label">Model 名称</span>
+              <button id="syncModelsBtn" type="button" class="btn-inline">↻ 同步最新模型</button>
+            </div>
+            <input id="cfgModel" type="text" list="syncedModelDatalist" placeholder="手动输入或点击右侧同步后从下方选择" />
+            <datalist id="syncedModelDatalist"></datalist>
+            <div id="syncedModelsWrap" class="synced-models-wrap is-hidden">
+              <div class="synced-models-bar">
+                <input id="modelFilterInput" type="search" placeholder="筛选已同步模型（如 deepseek / gpt / gemini / claude）…" />
+                <span id="syncedModelsCount" class="filter-count">0 个</span>
+              </div>
+              <select id="syncedModelSelect" size="6" class="model-listbox"></select>
+            </div>
+          </div>
+
+          <div class="settings-action-row">
+            <button id="testConnBtn" type="button" class="btn-secondary">测试连接</button>
+            <button id="saveSettingsBtn" type="button" class="btn-primary">保存配置</button>
+          </div>
+
+          <div id="connStatusBox" class="conn-status is-hidden" role="status" aria-live="polite"></div>
         </div>
       </div>
     </aside>

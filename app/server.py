@@ -282,6 +282,149 @@ def scan_copy(text: str) -> dict[str, Any]:
     }
 
 
+def derive_openai_urls(raw_url: str) -> tuple[str, str]:
+    """Accept base URL, /v1, or full /v1/chat/completions and return (chat_url, models_url)."""
+    u = (raw_url or "https://api.openai.com/v1/chat/completions").strip().rstrip("/")
+    if u.endswith("/chat/completions"):
+        base = u[: -len("/chat/completions")]
+        return u, f"{base}/models"
+    if u.endswith("/models"):
+        base = u[: -len("/models")]
+        return f"{base}/chat/completions", u
+    if re.search(r"/v\d+(?:beta\d*)?$", u) or u.endswith("/openai"):
+        return f"{u}/chat/completions", f"{u}/models"
+    return f"{u}/v1/chat/completions", f"{u}/v1/models"
+
+
+def _http_json_error_hint(code: int, detail: str) -> str:
+    if code == 401:
+        return "鉴权失败 (401)：请检查 API Key 是否正确或已过期。"
+    if code == 403:
+        return "权限不足 (403)：当前 Key 无权访问该端点或模型。"
+    if code == 404:
+        return "接口或模型不存在 (404)：请检查 Endpoint URL 或模型名称拼写。"
+    if code == 429:
+        return "触发限流或余额不足 (429)：请检查账户配额或稍后重试。"
+    return f"上游返回 HTTP {code}：{detail[:240]}"
+
+
+def fetch_upstream_models(payload: dict[str, Any]) -> dict[str, Any]:
+    api_url = (payload.get("api_url") or "https://api.openai.com/v1/chat/completions").strip()
+    api_key = (payload.get("api_key") or "").strip()
+    if not api_key:
+        raise ValueError("请先填入 API Key，再同步模型列表。")
+
+    chat_url, models_url = derive_openai_urls(api_url)
+    req = urllib.request.Request(
+        models_url,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Accept": "application/json",
+            "User-Agent": "HiccaiIdeaStudio/1.0",
+        },
+        method="GET",
+    )
+    import time
+    t0 = time.monotonic()
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            elapsed_ms = int((time.monotonic() - t0) * 1000)
+            parsed = json.loads(raw)
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(_http_json_error_hint(e.code, detail)) from e
+    except Exception as e:
+        raise RuntimeError(f"拉取模型列表失败（{models_url}）：{e}") from e
+
+    items = parsed.get("data") if isinstance(parsed, dict) else (parsed if isinstance(parsed, list) else [])
+    if not items and isinstance(parsed, dict) and isinstance(parsed.get("models"), list):
+        items = parsed["models"]
+
+    models = []
+    for it in items:
+        if isinstance(it, str):
+            models.append({"id": it, "created": 0, "owned_by": ""})
+        elif isinstance(it, dict):
+            mid = it.get("id") or it.get("name") or ""
+            if mid.startswith("models/"):
+                mid = mid[len("models/"):]
+            if mid:
+                models.append(
+                    {
+                        "id": mid,
+                        "created": int(it.get("created") or 0) if str(it.get("created") or "").isdigit() else 0,
+                        "owned_by": str(it.get("owned_by") or ""),
+                    }
+                )
+
+    # Sort newest first when timestamps exist, otherwise alphabetically while keeping chat models accessible
+    models.sort(key=lambda m: (-m["created"], m["id"].lower()))
+    return {
+        "ok": True,
+        "models_url": models_url,
+        "chat_url": chat_url,
+        "count": len(models),
+        "latency_ms": elapsed_ms,
+        "models": models,
+    }
+
+
+def test_upstream_connection(payload: dict[str, Any]) -> dict[str, Any]:
+    api_url = (payload.get("api_url") or "https://api.openai.com/v1/chat/completions").strip()
+    api_key = (payload.get("api_key") or "").strip()
+    model = (payload.get("model") or "").strip()
+    if not api_key:
+        raise ValueError("请先填入 API Key。")
+    if not model:
+        raise ValueError("请先填写或同步选择一个 Model 名称。")
+
+    chat_url, models_url = derive_openai_urls(api_url)
+    body = json.dumps(
+        {
+            "model": model,
+            "messages": [{"role": "user", "content": "Reply with OK only."}],
+            "max_tokens": 16,
+            "temperature": 0,
+        }
+    ).encode("utf-8")
+
+    req = urllib.request.Request(
+        chat_url,
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+            "User-Agent": "HiccaiIdeaStudio/1.0",
+        },
+        method="POST",
+    )
+    import time
+    t0 = time.monotonic()
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            elapsed_ms = int((time.monotonic() - t0) * 1000)
+            parsed = json.loads(raw)
+            reply = ""
+            if isinstance(parsed, dict) and parsed.get("choices"):
+                msg = parsed["choices"][0].get("message") or {}
+                reply = str(msg.get("content") or msg.get("reasoning_content") or "").strip()[:80]
+            return {
+                "ok": True,
+                "chat_url": chat_url,
+                "models_url": models_url,
+                "model": parsed.get("model", model) if isinstance(parsed, dict) else model,
+                "latency_ms": elapsed_ms,
+                "reply_preview": reply or "OK",
+            }
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(_http_json_error_hint(e.code, detail)) from e
+    except Exception as e:
+        raise RuntimeError(f"连接测试失败（{chat_url}）：{e}") from e
+
+
 def proxy_byok_generate(payload: dict[str, Any]) -> dict[str, Any]:
     api_url = (payload.get("api_url") or "https://api.openai.com/v1/chat/completions").strip()
     api_key = (payload.get("api_key") or "").strip()
@@ -293,6 +436,7 @@ def proxy_byok_generate(payload: dict[str, Any]) -> dict[str, Any]:
     if not prompt:
         raise ValueError("Prompt 不能为空。")
 
+    chat_url, _ = derive_openai_urls(api_url)
     body = json.dumps(
         {
             "model": model,
@@ -305,11 +449,12 @@ def proxy_byok_generate(payload: dict[str, Any]) -> dict[str, Any]:
     ).encode("utf-8")
 
     req = urllib.request.Request(
-        api_url,
+        chat_url,
         data=body,
         headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {api_key}",
+            "User-Agent": "HiccaiIdeaStudio/1.0",
         },
         method="POST",
     )
@@ -321,7 +466,7 @@ def proxy_byok_generate(payload: dict[str, Any]) -> dict[str, Any]:
             return {"content": content, "model": parsed.get("model", model)}
     except urllib.error.HTTPError as e:
         detail = e.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"上游模型返回 HTTP {e.code}: {detail}") from e
+        raise RuntimeError(_http_json_error_hint(e.code, detail)) from e
     except Exception as e:
         raise RuntimeError(f"模型请求失败: {e}") from e
 
@@ -387,6 +532,10 @@ class StudioHandler(BaseHTTPRequestHandler):
                 self._send_json(run_forge(body))
             elif path == "/api/scan-copy":
                 self._send_json(scan_copy(body.get("text", "")))
+            elif path == "/api/models":
+                self._send_json(fetch_upstream_models(body))
+            elif path == "/api/test-connection":
+                self._send_json(test_upstream_connection(body))
             elif path == "/api/generate":
                 self._send_json(proxy_byok_generate(body))
             else:
