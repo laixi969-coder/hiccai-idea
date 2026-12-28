@@ -1,7 +1,7 @@
 {
   "$schema_meta": {
     "version": "2.1.0",
-    "purpose": "创意生产 Skill / 产品底层结构化案例与过程语料库（基于数英网 2023-2026 获奖案例、代理商幕后专访与终审评委评语实测采集）",
+    "purpose": "创意生产 Skill / 产品底层结构化案例与过程语料库（基于 2023-2026 全球与本土主流广告奖获奖案例、代理商幕后专访与终审评委评语实测采集）",
     "record_fields": {
       "id": "唯一编号",
       "title": "项目名称",
@@ -21,7 +21,7 @@
       "jury_praise": "评委/行业核心赞誉点",
       "jury_critique": "评委真实挑刺或扣分风险（红队语料）",
       "verified_result": "可验证的商业或传播结果",
-      "source_urls": "数英网真实溯源链接",
+      "source_urls": "公开案例溯源链接",
       "region": "地域来源（domestic | international）",
       "tone_tags": "情绪与创意调性标签数组（防同质化检索核心字段）"
     },
