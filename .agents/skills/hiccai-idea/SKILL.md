@@ -5,7 +5,7 @@ description: All-medium advertising and campaign creative production engine powe
 
 # Hiccai Idea（全媒介创意生产引擎）
 
-基于数英奖（DAwards）、戛纳、D&AD、One Show、金投赏、艾菲 66 条实证获奖案例与 47 个正交创意算子，强制绕开「AI 广告腔 / 第一反应废稿」，产出可直接执行的 **视频 / 文案 / 视觉 / 整合事件** 方案。
+基于国内年度创意大奖、戛纳、D&AD、One Show、金投赏、艾菲 66 条实证获奖案例与 47 个正交创意算子，强制绕开「AI 广告腔 / 第一反应废稿」，产出可直接执行的 **视频 / 文案 / 视觉 / 整合事件** 方案。
 
 ## 核心铁律（不可跳过）
 1. **先排雷再发散**：必须先列出 3 个最容易想到的「第一反应平庸解（Cliché Blacklist）」并明确禁用，才允许出正式方案。
@@ -39,7 +39,7 @@ python3 scripts/retrieve_engine.py --query "<核心品类/节点/难题关键词
 ### Step 4 · 按媒介输出可执行交付物
 读取 [references/medium-blueprints.md](references/medium-blueprints.md)，按用户所需媒介展开**完整落地稿**（视频必须交 6 栏节拍脚本与原话台词；文案必须交可用终稿并过禁词表；视觉必须交 `A+B→C` 构图公式与生图/执行指令；整合必须交机制闭环与 UGC 接口）。
 
-### Step 5 · 数英终审三派红队审核与精修
+### Step 5 · 行业终审三派红队审核与精修
 读取 [references/critic-rubric.md](references/critic-rubric.md)，模拟 **实效商业派 + 工艺原创派 + 路人传播派** 逐条核检 8 条扣分红线并按 100 分制打分：
 - **≥82 分且无红线 1 否决**：标记通过并给出最终推荐排序；
 - **<82 分或触发一票否决**：当场指出命中的红线编号，强制更换算子重写该路线，最终将「红队打回记录 → 精修终版」一并呈现。
