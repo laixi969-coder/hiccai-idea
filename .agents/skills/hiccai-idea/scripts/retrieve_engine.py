@@ -256,7 +256,7 @@ def main() -> None:
                         "creative_leap": c["creative_leap"],
                         "rejected_cliches": c["rejected_cliches"],
                         "jury_critique": c["jury_critique"],
-                        "source_url": c["source_urls"][0],
+                        "source_url": (c.get("source_urls") or [""])[0],
                     }
                     for c in picked_cases
                 ],
@@ -278,7 +278,7 @@ def main() -> None:
                 "rejected_cliches": c["rejected_cliches"],
                 "creative_leap": c["creative_leap"],
                 "jury_critique": c["jury_critique"],
-                "source_url": c["source_urls"][0],
+                "source_url": (c.get("source_urls") or [""])[0],
             }
             for c in direct_refs
         ],
@@ -294,7 +294,8 @@ def main() -> None:
     print(f"- **输入检索**：`{args.query or '(通用盲抽)'}` | **目标媒介**：`{args.medium}` | **随机种子**：`{args.seed}`\n")
     print("## 一、最相关同域/同约束避坑参考（重点看「被毙废稿」与「评委挑刺」）")
     for c in payload["direct_domain_references"]:
-        print(f"- **[{c['region']}] {c['brand']}《{c['title']}》**（{c['industry']} | {c['source_url']}）")
+        src_part = f" | {c['source_url']}" if c.get("source_url") else ""
+        print(f"- **[{c['region']}] {c['brand']}《{c['title']}》**（{c['industry']}{src_part}）")
         print(f"  - 避坑废稿：{'；'.join(c['rejected_cliches'])}")
         print(f"  - 顿悟转折：{c['creative_leap']}")
         print(f"  - 红队警示：{'；'.join(c['jury_critique'])}")
@@ -307,9 +308,10 @@ def main() -> None:
             print(f"  - 强制提问：{op['prompt_q']}")
         print("- **跨界标杆对标**：")
         for bc in card["benchmark_cases"]:
+            src_tail = f" ({bc['source_url']})" if bc.get("source_url") else ""
             print(
                 f"  - [{bc['region']}·{bc['industry']}·{bc['primary_medium']}] **{bc['brand']}《{bc['title']}》**"
-                f"（调性：{'/'.join(bc['tone_tags'])}）→ {bc['creative_leap']} ({bc['source_url']})"
+                f"（调性：{'/'.join(bc['tone_tags'])}）→ {bc['creative_leap']}{src_tail}"
             )
 
 

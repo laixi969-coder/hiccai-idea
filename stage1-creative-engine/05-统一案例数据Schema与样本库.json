@@ -1,7 +1,7 @@
 {
   "$schema_meta": {
     "version": "2.1.0",
-    "purpose": "创意生产 Skill / 产品底层结构化案例与过程语料库（基于数英网 2023-2026 获奖案例、代理商幕后专访与终审评委评语实测采集）",
+    "purpose": "创意生产 Skill / 产品底层结构化案例与过程语料库（基于行业公开案例库 2023-2026 获奖案例、代理商幕后专访与终审评委评语实测采集）",
     "record_fields": {
       "id": "唯一编号",
       "title": "项目名称",
@@ -21,7 +21,7 @@
       "jury_praise": "评委/行业核心赞誉点",
       "jury_critique": "评委真实挑刺或扣分风险（红队语料）",
       "verified_result": "可验证的商业或传播结果",
-      "source_urls": "数英网真实溯源链接",
+      "source_urls": "行业公开案例库真实溯源链接",
       "region": "地域来源（domestic | international）",
       "tone_tags": "情绪与创意调性标签数组（防同质化检索核心字段）"
     },
@@ -39,7 +39,7 @@
       "industry": "食品饮料",
       "primary_medium": "visual",
       "awards": [
-        "2026 数英奖 全场大奖（85/206票）+ 户外/内容/媒介/美术4金 + 文案银",
+        "2026 国内年度创意大奖 全场大奖（85/206票）+ 户外/内容/媒介/美术4金 + 文案银",
         "2026 金投赏 品牌组全场大奖",
         "2026 4A创意奖 全场大奖",
         "2026 大中华区艾菲奖 金奖",
@@ -77,11 +77,7 @@
         "最终大屏为了商业识别度从深色妥协为白底，并从 34 颗精简为 19 颗（执行中的商业权衡样本）"
       ],
       "verified_result": "99% 社媒传播内容为路人自发 UGC，带动核心区域市场份额暴涨 368 BPS。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/356061.html",
-        "https://www.digitaling.com/articles/1425654.html",
-        "https://www.digitaling.com/articles/1643361.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "古典视觉双关",
@@ -98,7 +94,7 @@
       "industry": "食品饮料",
       "primary_medium": "integrated",
       "awards": [
-        "2025 数英奖 全场大奖（76/261票）+ 短视频/娱乐/事件/整合4金",
+        "2025 国内年度创意大奖 全场大奖（76/261票）+ 短视频/娱乐/事件/整合4金",
         "2025 中国广告长城奖 金奖"
       ],
       "raw_brief": "渗透率已超 90% 的国民乳企在春节送礼红海实现品效合一增长。",
@@ -132,11 +128,7 @@
         "终审以 76 票险胜《家庭药品置顶行动》70 票，反映纯商业娱乐与公共社会价值间的评判权衡"
       ],
       "verified_result": "带动伊利春节周期销售同比暴增 60%，被评为当年商业、创意、流量三丰收标杆。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/328075.html",
-        "https://www.digitaling.com/articles/1277163.html",
-        "https://www.digitaling.com/articles/1436791.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "喜剧降维",
@@ -153,7 +145,7 @@
       "industry": "数码电器",
       "primary_medium": "video",
       "awards": [
-        "2023 数英奖 短片/媒介/美术/视频制作 4项金奖",
+        "2023 国内年度创意大奖 短片/媒介/美术/视频制作 4项金奖",
         "2023 龍璽 全场大奖",
         "2023 金投赏 视频创意全场大奖",
         "2023 长城奖 金奖"
@@ -188,10 +180,7 @@
         "高制作与长周期（历时两年打磨）对常规快节奏商业投放复刻门槛较高"
       ],
       "verified_result": "首发冲上 B 站全站热门第 2，单平台播放量破 770 万。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/226253.html",
-        "https://www.digitaling.com/articles/872017.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "奇幻陌生化",
@@ -208,7 +197,7 @@
       "industry": "美妆个护",
       "primary_medium": "copy",
       "awards": [
-        "2026 数英奖 技艺-文案类金奖 + 创意-短片类金奖 + 营销-内容营销类金奖"
+        "2026 国内年度创意大奖 技艺-文案类金奖 + 创意-短片类金奖 + 营销-内容营销类金奖"
       ],
       "raw_brief": "连续 5 年做「性别不是边界线」之后，如何在三八妇女节回应更复杂的当下女性议题。",
       "dead_constraints": [
@@ -239,11 +228,8 @@
       "jury_critique": [
         "片子拍得好，但不知道珀莱雅在哪（多位评委指出品牌与产品关联度偏弱）"
       ],
-      "verified_result": "横扫 2026 数英奖文案、短片、内容营销三项金奖，引发全网深度二创讨论。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/362956.html",
-        "https://www.digitaling.com/articles/1478371.html"
-      ],
+      "verified_result": "横扫 2026 国内年度创意大奖文案、短片、内容营销三项金奖，引发全网深度二创讨论。",
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "反正确真话",
@@ -260,7 +246,7 @@
       "industry": "运动",
       "primary_medium": "video",
       "awards": [
-        "2026 数英奖 创意-广告片类金奖 + 互动体验类银奖"
+        "2026 国内年度创意大奖 创意-广告片类金奖 + 互动体验类银奖"
       ],
       "raw_brief": "全运会粤港澳节点 + 苏炳添家乡退役谢幕战，延续全球「不试试看，哪来胜算」精神。",
       "dead_constraints": [
@@ -294,11 +280,7 @@
         "部分非粤语区受众需依赖字幕或本地网友科普方能体会全部谐音双关"
       ],
       "verified_result": "大湾区斩获 10 亿+ 曝光，本地网友自发化身科普官向外地扩散。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/356390.html",
-        "https://www.digitaling.com/articles/1434586.html",
-        "https://www.digitaling.com/articles/1428951.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "方言文化同构",
@@ -315,7 +297,7 @@
       "industry": "食品饮料",
       "primary_medium": "video",
       "awards": [
-        "2024 数英奖 广告片金奖 + 视频制作金奖",
+        "2024 国内年度创意大奖 广告片金奖 + 视频制作金奖",
         "2025 CLIO Music 银奖",
         "2024 龍璽 影视广播金奖 + 视效金奖"
       ],
@@ -348,10 +330,7 @@
         "偏品牌高度形象大片，在电商直接转化端依赖其他整合动作协同"
       ],
       "verified_result": "成为 2024 巴黎奥运期间国民度与专业度双高标杆大片，斩获国内外多项影视与音乐大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/310176.html",
-        "https://www.digitaling.com/articles/1248260.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "东方史诗美学",
@@ -368,7 +347,7 @@
       "industry": "电商零售",
       "primary_medium": "integrated",
       "awards": [
-        "2026 数英奖 短视频/内容营销/事件营销 3金 + 户外银 + 全场大奖决选提名",
+        "2026 国内年度创意大奖 短视频/内容营销/事件营销 3金 + 户外银 + 全场大奖决选提名",
         "2026 龍璽 影视类别大奖 + 金奖"
       ],
       "raw_brief": "马年春节营销大战中建立情感好感，并自然带出淘宝「买机票/火车票」新业务心智。",
@@ -399,10 +378,7 @@
         "终审角逐中票数略逊于视觉颠覆性与小预算爆发力极强的亨氏《想赢的番茄》"
       ],
       "verified_result": "全网话题阅读破 3.1 亿+，引爆跨代际晒童年老照片热潮。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/361150.html",
-        "https://www.digitaling.com/articles/1643361.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "童年身体记忆",
@@ -419,7 +395,7 @@
       "industry": "运动",
       "primary_medium": "integrated",
       "awards": [
-        "2026 数英奖 事件营销金奖 + 全场大奖决选提名",
+        "2026 国内年度创意大奖 事件营销金奖 + 全场大奖决选提名",
         "2026 龍璽 实时响应金奖"
       ],
       "raw_brief": "突发舆情应对：电商详情页英文机翻「穿阿迪在城里办事」遭全网截图群嘲。",
@@ -450,11 +426,7 @@
         "高度依赖偶发热点事件与客户内部极端敏捷授权，属于机会型实时战役"
       ],
       "verified_result": "将潜在公关失误逆转为全民自发参与的社交造节，带动限定单品售罄与高好感讨论。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/374793.html",
-        "https://www.digitaling.com/articles/1627261.html",
-        "https://www.digitaling.com/articles/1643361.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "危机自黑造节",
@@ -471,7 +443,7 @@
       "industry": "健康",
       "primary_medium": "visual",
       "awards": [
-        "2025 数英奖 平面户外金奖 + 全场大奖决选亚军（70/261票）"
+        "2025 国内年度创意大奖 平面户外金奖 + 全场大奖决选亚军（70/261票）"
       ],
       "raw_brief": "配合历时两年研发的 ISO 8317 防儿童误开启安全药箱，呼吁预防儿童误服药中毒。",
       "dead_constraints": [
@@ -500,11 +472,8 @@
       "jury_critique": [
         "在 2025 全场大奖终审中以 6 票微弱差距惜败给强商业销售爆发力的《过年好搭子》"
       ],
-      "verified_result": "以 70 票斩获 2025 数英奖全场大奖第二高票，成为当年最具口碑的公益媒介标杆。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1452128.html",
-        "https://www.digitaling.com/articles/1436791.html"
-      ],
+      "verified_result": "以 70 票斩获 2025 国内年度创意大奖全场大奖第二高票，成为当年最具口碑的公益媒介标杆。",
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "轻巧公益",
@@ -521,7 +490,7 @@
       "industry": "互联网",
       "primary_medium": "video",
       "awards": [
-        "2026 数英奖 短视频金奖 + 创意技术金奖",
+        "2026 国内年度创意大奖 短视频金奖 + 创意技术金奖",
         "2026 龍璽 影视类金奖"
       ],
       "raw_brief": "愚人节推出美团生活 AI「问小团」，抢占解决日常生活纠结难题的心智入口。",
@@ -553,10 +522,7 @@
         "麻烦死了这个文字梗本身有小题大做的贫乏感"
       ],
       "verified_result": "自然登上 B 站全站热榜，成为 2026 年度最具代表性的叙事型全 AI 商业短片。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/364587.html",
-        "https://www.digitaling.com/articles/1485833.html"
-      ],
+      "source_urls": [],
       "region": "domestic",
       "tone_tags": [
         "荒诞黑色幽默",
@@ -603,9 +569,7 @@
         "需要品牌最高决策层与法务/精算体系深度共创，非纯外部代理商可单点完成"
       ],
       "verified_result": "上线 10 个月真实救助 1292 人，官网流量暴涨 3 倍、新保单增长 9%，品牌好感度登顶行业第一。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/367793.html"
-      ],
+      "source_urls": [],
       "region": "international",
       "tone_tags": [
         "制度级改造",
@@ -652,9 +616,7 @@
         "属于极高技术工艺定制的定向 B2B 破圈战役，面向大众 C 端需配合二次传播"
       ],
       "verified_result": "横扫 D&AD 黑铅笔与 One Show 全场大奖，极大扭转全球媒介买方对 Spotify 视频广告位的认知。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/340206.html"
-      ],
+      "source_urls": [],
       "region": "international",
       "tone_tags": [
         "B2B媒介劫持",
@@ -707,10 +669,7 @@
         "强依赖特定时间窗口的竞品争议事件，需趁热打出节奏"
       ],
       "verified_result": "逼出 OpenAI CEO Sam Altman 公开回应并引爆全球科技圈自发二创，斩获 2026 戛纳 Film 全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/365623.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-002",
@@ -757,10 +716,7 @@
         "强批判立场极度依赖品牌自身极致的平价透明产品底气，否则易遭反噬"
       ],
       "verified_result": "斩获 2026 戛纳健康狮全场大奖，成为成分透明品牌资产教科书。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/356089.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-003",
@@ -806,9 +762,7 @@
         "高风险叛逆策略仅适配自带邪典基因的挑战者品牌"
       ],
       "verified_result": "零官方社媒投流下引发跨平台大规模自发检索与全网热议。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/362130.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-004",
@@ -853,9 +807,7 @@
         "部分从业者指出对比未计入往返机票及海外住宿成本，存在策略逻辑边界争议"
       ],
       "verified_result": "小预算实时户外斩获 2026 LIA 3 项铜奖，引爆加拿大球迷社交讨论。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/367562.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-005",
@@ -900,10 +852,7 @@
         "需要品牌 CEO 亲自背书承担公共调侃风险"
       ],
       "verified_result": "获《华尔街日报》等全球主流媒体报道，横扫戛纳品牌体验全场大奖与 One Show 大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html",
-        "https://www.digitaling.com/articles/1519693.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-006",
@@ -948,9 +897,7 @@
         "需精细设计兑换防刷风控机制"
       ],
       "verified_result": "上线仅 5 天吸引超 230 万名山寨玩家转入正版官服，夺得戛纳游戏娱乐狮全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-007",
@@ -994,9 +941,7 @@
         "依赖顶级球星与热门游戏生态深度定制配合"
       ],
       "verified_result": "Twitch 吸引 18 万+ 观众围观，即时核销 1.6 万张优惠券，直接促成 130 万美元销售额。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1370032.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-008",
@@ -1040,9 +985,7 @@
         "强地缘情绪项目，商业转化以品牌好感与国民认同为主"
       ],
       "verified_result": "引爆拉美与国际媒体狂潮，斩获 2026 The One Show 最佳品牌方全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1519693.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-009",
@@ -1086,9 +1029,7 @@
         "跨机构接口协同门槛高，需要银行主导底层系统打通"
       ],
       "verified_result": "已落地 1.75 万个街边 POS 终端（计划扩至 12 万个），摘得 2026 戛纳创意数据狮全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-010",
@@ -1132,9 +1073,7 @@
         "高度依赖特定文化巧合与赌中歌单的胆识"
       ],
       "verified_result": "开场第 1 分钟触发改价，15 分钟全部售罄，活跃用户暴涨 173%，品类社媒讨论份额达 92.7%。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-011",
@@ -1181,10 +1120,7 @@
         "要求品牌对原材料通胀波动有极强供应链成本锁价能力"
       ],
       "verified_result": "横扫 2025 戛纳印刷全场大奖、双金狮与 D&AD 双黄铅笔，在货架形成绝对视觉区隔。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/319388.html",
-        "https://www.digitaling.com/articles/1370032.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-012",
@@ -1231,9 +1167,7 @@
         "需与法务及警方保持极高同步度，确保不干扰办案"
       ],
       "verified_result": "催生 6,000+ 篇媒体报道、8 亿+ 自然曝光、追踪器互动超 220 万次，稳住复活节旺季。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/371699.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-013",
@@ -1278,9 +1212,7 @@
         "大规模铺开依赖线下餐饮渠道包装供应链协同"
       ],
       "verified_result": "在全球 11 个国家合作餐厅限量落地，横扫 One Show 金铅笔、Clio 金奖及 D&AD 铅笔。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/359673.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-014",
@@ -1325,10 +1257,7 @@
         "长期维持需确保奖金池远小于追回的逃票票款增量"
       ],
       "verified_result": "低成本大幅压降孟买干线逃票率与执法冲突，斩获 2025 戛纳 PR 全场大奖与商业转型金狮。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/339170.html",
-        "https://www.digitaling.com/articles/1371306.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-015",
@@ -1345,7 +1274,7 @@
         "身体体验隐喻"
       ],
       "awards": [
-        "2026 D&AD Awards Graphic Design & Art Direction 双木铅笔（数英9.8分）"
+        "2026 D&AD Awards Graphic Design & Art Direction 双木铅笔（行业9.8分）"
       ],
       "raw_brief": "精酿啤酒品牌在年底酒局季送出倡导健康节制、但毫不说教的节日礼盒。",
       "dead_constraints": [
@@ -1370,10 +1299,8 @@
       "jury_critique": [
         "属于小众精品礼赠级设计，需配合渠道解释玩法"
       ],
-      "verified_result": "数英获得 9.8 罕见高分并斩获 2026 D&AD 双木铅笔。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/365889.html"
-      ]
+      "verified_result": "行业获得 9.8 罕见高分并斩获 2026 D&AD 双木铅笔。",
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-016",
@@ -1419,10 +1346,7 @@
         "制作精度与美术成本极高"
       ],
       "verified_result": "奥斯卡典礼首播惊艳业界，横扫 2026 戛纳导演工艺全场大奖与 D&AD 三座黄铅笔。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/369509.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-017",
@@ -1466,10 +1390,7 @@
         "尺度和选材需拿捏在「无伤大雅的讨人嫌」而非触及严重伦理红线"
       ],
       "verified_result": "以极高记忆度斩获 2025 CLIO 30秒以内影片金奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/340255.html",
-        "https://www.digitaling.com/articles/1360645.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-018",
@@ -1513,10 +1434,8 @@
       "jury_critique": [
         "高度依赖导演喜剧节奏与后期声画无缝衔接功力"
       ],
-      "verified_result": "斩获 2026 LIA 制作与后期全场大奖及导演金奖，数英评分 9.4。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/377131.html"
-      ]
+      "verified_result": "斩获 2026 LIA 制作与后期全场大奖及导演金奖，行业评分 9.4。",
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-019",
@@ -1564,9 +1483,7 @@
         "需严控现场安全防护避免路人用力过猛受伤"
       ],
       "verified_result": "横扫戛纳、D&AD、One Show、LIA、Spikes Asia 五大国际奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/363649.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-020",
@@ -1613,9 +1530,7 @@
         "属于典型公关话题拉升，需配合航司酒店落地转化"
       ],
       "verified_result": "跨旅游与健康赛道在戛纳、Clio、LIA、One Show 全面获奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/352442.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-021",
@@ -1658,9 +1573,7 @@
         "依赖热点时机与本地租车渠道快速配合"
       ],
       "verified_result": "斩获 2026 戛纳音频与广播狮全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-022",
@@ -1704,9 +1617,7 @@
         "需要拿到多首顶级版权金曲的 1 秒片段合规授权"
       ],
       "verified_result": "以 1 秒极低媒介成本撬动海啸级猜歌互动，摘得 2025 戛纳音频与广播全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1370032.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-023",
@@ -1750,9 +1661,7 @@
         "前期悬念保密与原唱配合度要求极高"
       ],
       "verified_result": "一举斩获 2024 戛纳音频与公关双料全场大奖，大幅拉动免费听力检查预约。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1227001.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-024",
@@ -1797,10 +1706,7 @@
         "需防羊毛党故意录 3 分钟空白语音撸券"
       ],
       "verified_result": "横扫 2026 戛纳社交与创作者全场大奖及 4 座金狮，由巴西推向全球市场。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/359344.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-025",
@@ -1843,10 +1749,7 @@
         "强依赖品牌自身真实的历史文化资产，新品牌不可生搬硬套"
       ],
       "verified_result": "引爆 90 年代 Britpop 复古潮与联名售罄，包揽 2026 戛纳娱乐狮与音乐娱乐狮双料全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/372189.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-026",
@@ -1889,9 +1792,7 @@
         "核心依赖精准的概念重命名，需确保背后工程合作真实扎实"
       ],
       "verified_result": "斩获 2026 戛纳 Creative B2B 全场大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-027",
@@ -1936,10 +1837,7 @@
         "极度依赖顶级不可替代人物卡司的真实关系积淀"
       ],
       "verified_result": "获 2026 戛纳奢侈品 360 全场大奖及 Clio 时尚美妆金奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/353940.html",
-        "https://www.digitaling.com/articles/1530318.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-INTL-028",
@@ -1980,12 +1878,10 @@
         "用顶级动画奇观优雅解构晦涩汽车底层域控技术"
       ],
       "jury_critique": [
-        "数英评论区存在两极争议：部分受众认为极客隐喻过于抽象、不如直接看驾驶爽感"
+        "行业评论区存在两极争议：部分受众认为极客隐喻过于抽象、不如直接看驾驶爽感"
       ],
       "verified_result": "斩获 2026 CLIO 影片工艺动画金奖与戛纳视效入围。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/342369.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-001",
@@ -2002,7 +1898,7 @@
         "方言本土化"
       ],
       "awards": [
-        "2024 数英奖 技艺-文案类金奖 + 创意-短视频类金奖",
+        "2024 国内年度创意大奖 技艺-文案类金奖 + 创意-短视频类金奖",
         "2025 金投赏 影视制作服务银奖"
       ],
       "raw_brief": "2024 全新电动 MINI COOPER 上市，在新能源狂卷大空间冰箱彩电的红海里重新唤起年轻人玩心与试驾。",
@@ -2031,9 +1927,7 @@
         "强京味儿人设与语言梗对非北方方言区受众亲近度存在轻微区隔"
       ],
       "verified_result": "全网曝光 10 亿+、互动 600 万+，车型登微博汽车热榜第 1，到店试驾人数翻倍。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/308069.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-002",
@@ -2050,7 +1944,7 @@
         "汉字拆解"
       ],
       "awards": [
-        "2023 数英奖 技艺-文案类金奖 + 创意-短视频类银奖",
+        "2023 国内年度创意大奖 技艺-文案类金奖 + 创意-短视频类银奖",
         "台湾 4A 最佳影片广告文案银奖"
       ],
       "raw_brief": "上市 20 余年的 FOCUS 新增 WAGON 旅行车版本，突破竞品疯狂加赠配置的价格战。",
@@ -2079,9 +1973,7 @@
         "评委犀利提醒地域差异：熟悉的台湾文艺味道，但在内地高度内卷新能源技术的语境下不讲技术容易被暴捶"
       ],
       "verified_result": "触达 703 万人，上市 2 周接单破 1,800 张，上市 1 个月夺台湾中型车销量冠军。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/237915.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-003",
@@ -2099,7 +1991,7 @@
       ],
       "awards": [
         "2026 上海国际广告奖 制作类中长视频金奖",
-        "2026 数英奖 短片铜奖 + 内容营销铜奖"
+        "2026 国内年度创意大奖 短片铜奖 + 内容营销铜奖"
       ],
       "raw_brief": "将高德 2025 重大 AI 真人/熟人语音包更新柔性输出，避免冷冰冰的工具说明书感。",
       "dead_constraints": [
@@ -2125,10 +2017,8 @@
       "jury_critique": [
         "评委三连锐评：开车听已故亲人声音是否分心？悲情牌包裹性偏窄、共情不等于下载使用驱动力、功能转化最后仅剩一行字"
       ],
-      "verified_result": "斩获 2026 上海国际广告奖制作类金奖及数英奖双铜，其评委反馈极具红队校准价值。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/351721.html"
-      ]
+      "verified_result": "斩获 2026 上海国际广告奖制作类金奖及国内年度创意大奖双铜，其评委反馈极具红队校准价值。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-004",
@@ -2145,7 +2035,7 @@
         "物理实证"
       ],
       "awards": [
-        "2026 数英奖 营销-内容营销类银奖",
+        "2026 国内年度创意大奖 营销-内容营销类银奖",
         "2026 金投赏 视频整合营销提名"
       ],
       "raw_brief": "6 万级国民车荣威 i6 在参数同质化车市突围，向 Z 世代证明发动机耐用省油动力足。",
@@ -2174,9 +2064,7 @@
         "传统汽车营销视角指出整车垂直卖点露出占比较少，但破圈效应极强"
       ],
       "verified_result": "上线 10 天 B 站播放破 1,050 万（2026 汽车区长视频 TOP1），全站热门在榜超 200 小时。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/378041.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-005",
@@ -2193,7 +2081,7 @@
         "大型空间装置"
       ],
       "awards": [
-        "2024 数英奖 创意-互动场景类金奖 + 事件营销银奖",
+        "2024 国内年度创意大奖 创意-互动场景类金奖 + 事件营销银奖",
         "长城奖 场景营销金奖",
         "上海国际广告奖 金奖"
       ],
@@ -2221,9 +2109,7 @@
         "跨国大制作对预算与极端天气应急统筹要求极高"
       ],
       "verified_result": "冰岛国家电台及全球 120 家媒体报道，赢得媒体价值超 3,500 万元，当月该型号销量超额增长 8.7%。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/277122.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-006",
@@ -2240,7 +2126,7 @@
         "铜版画影调"
       ],
       "awards": [
-        "2024 数英奖 互动场景金奖 + 视频制作金奖 + 3银",
+        "2024 国内年度创意大奖 互动场景金奖 + 视频制作金奖 + 3银",
         "CLIO 动画双银",
         "2025 ADC Merit"
       ],
@@ -2269,9 +2155,7 @@
         "评委指出在整合营销赛道中整合转化动作浓度偏低、商业量化数据偏笼统"
       ],
       "verified_result": "登陆 BBC 及官方渠道全网播放数千万次，线下特展吸引数万观众与 500+ 媒体报道。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/319640.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-007",
@@ -2288,7 +2172,7 @@
         "真实救命闭环"
       ],
       "awards": [
-        "2024 数英奖 公益金奖",
+        "2024 国内年度创意大奖 公益金奖",
         "金投赏 户外全场大奖 + AI创新金奖",
         "龍璽 公益全场大奖",
         "艾菲金奖",
@@ -2319,9 +2203,7 @@
         "高度依赖逝者家属充分授权与极度克制的伦理边界拿捏"
       ],
       "verified_result": "一周发放 3,200+ 个氧气瓶，8 小时直播覆盖 957.6 万人，总曝光 12.1 亿。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/317043.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-008",
@@ -2338,7 +2220,7 @@
         "去说教产品营销"
       ],
       "awards": [
-        "2026 数英奖 营销-整合营销类金奖 + 公益类入围"
+        "2026 国内年度创意大奖 营销-整合营销类金奖 + 公益类入围"
       ],
       "raw_brief": "重阳节「搭把手计划」第三年，既要打破煽情疲劳，又要真实拉动冷门适老产品销量。",
       "dead_constraints": [
@@ -2365,9 +2247,7 @@
         "评委三点锐评：各触点仅重复同一动作缺专属玩法；线下大段文案可读性差；片子调性酷似早期美团买药缺少形式创新"
       ],
       "verified_result": "话题阅读超 1.2 亿，适老产品站内搜索同比增 50%，异地子女下单占比增 10%。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/355368.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-009",
@@ -2384,7 +2264,7 @@
         "品牌大转型"
       ],
       "awards": [
-        "2023 数英奖 短视频金奖 + 文案金奖",
+        "2023 国内年度创意大奖 短视频金奖 + 文案金奖",
         "金投赏 品牌组整合传播全场大奖",
         "艾菲金奖",
         "长城奖金奖",
@@ -2416,9 +2296,7 @@
         "大众评分（7.6）略低于专业评委，反映高浓度秦腔喊麦风格与部分都市轻户外用户审美存在一定距离"
       ],
       "verified_result": "全网曝光 7 亿+，品牌搜索指数暴增 19,345%，惊蛰鞋冲上户外鞋热卖榜 Top 3。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/239840.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-010",
@@ -2435,7 +2313,7 @@
         "虚构演成现实"
       ],
       "awards": [
-        "2025 数英奖 整合营销金奖 + 短片银奖",
+        "2025 国内年度创意大奖 整合营销金奖 + 短片银奖",
         "2025 龍璽 龙飞天外金奖 + 影视广播类别大奖"
       ],
       "raw_brief": "进入中国 30 年的去屑龙头长期被困在功能专家心智且显老气，亟需专属品牌的情感价值平台。",
@@ -2458,15 +2336,13 @@
         "未来藏在过去里——从瓶身 Logo 英文名里挖出情感资产。"
       ],
       "jury_praise": [
-        "从产品功能精准升维到情绪价值，把虚构故事演成真实社会行动（数英 9.4 高分）"
+        "从产品功能精准升维到情绪价值，把虚构故事演成真实社会行动（行业 9.4 高分）"
       ],
       "jury_critique": [
         "线下真接单需严格把控陌生人接触的安全边界"
       ],
-      "verified_result": "全网自发追问下单与加盟，斩获 2025 数英奖整合营销金奖及龍璽多项大奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/329062.html"
-      ]
+      "verified_result": "全网自发追问下单与加盟，斩获 2025 国内年度创意大奖整合营销金奖及龍璽多项大奖。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-011",
@@ -2483,7 +2359,7 @@
         "村T破圈带货"
       ],
       "awards": [
-        "2026 数英奖 营销-整合营销类金奖",
+        "2026 国内年度创意大奖 营销-整合营销类金奖",
         "2026 4A 创意奖 文化整合传播银奖"
       ],
       "raw_brief": "连续 10 年销量第一的维达，「超韧湿水不易破」已被抄成标配，做了 11 年的纸巾婚纱 IP 也遇审美疲劳。",
@@ -2511,9 +2387,7 @@
         "部分评委提醒：强调「韧」与非遗的结合略显策略牵强，需观察是短期流量脉冲还是长期增长"
       ],
       "verified_result": "全网曝光 2 亿+，主题直播间场观 110 万+，专场销售环比飙升 700%+。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/377831.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-012",
@@ -2530,7 +2404,7 @@
         "零预算撬动"
       ],
       "awards": [
-        "2024 数英奖 户外金奖 + 公益金奖 + 全场大奖最高单品票（82票）",
+        "2024 国内年度创意大奖 户外金奖 + 公益金奖 + 全场大奖最高单品票（82票）",
         "2025 D&AD 木铅笔",
         "CLIO 铜奖"
       ],
@@ -2560,9 +2434,7 @@
         "公益传播普遍需持续跟进从「艺术震撼」到「真实带老人去医院测评」的后端闭环转化"
       ],
       "verified_result": "零预算撬动 1,786 万+ 地铁人次见证、1.29 亿声量，帮助合作公益机构捐款增长 106%。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/283723.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-013",
@@ -2579,7 +2451,7 @@
         "大型公共装置"
       ],
       "awards": [
-        "2025 数英奖 互动场景金奖 + 美术金奖 + 事件营销金奖 + 公益银奖",
+        "2025 国内年度创意大奖 互动场景金奖 + 美术金奖 + 事件营销金奖 + 公益银奖",
         "2026 金投赏户外银奖"
       ],
       "raw_brief": "连续 6 年的超级公益 IP「诗歌 POS 机」第 7 年突破审美疲劳，体现山区孩子从写苦闷转向写快乐的成长。",
@@ -2608,9 +2480,7 @@
         "大型实体公共艺术装置落地与运维审批门槛较高"
       ],
       "verified_result": "微博话题阅读 4.1 亿、互动 500 万+，7 年累计帮扶 7,000+ 山区儿童、收诗 6,000+ 首。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/348991.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-014",
@@ -2627,7 +2497,7 @@
         "真实诗作改编"
       ],
       "awards": [
-        "2024 数英奖 创意-短片类金奖 + 公益铜奖",
+        "2024 国内年度创意大奖 创意-短片类金奖 + 公益铜奖",
         "2024 4A 影视广播铜奖"
       ],
       "raw_brief": "回应外界对诗歌公益持续 5 年的尖锐质疑：「写诗不像捐钱修路，真的让大山里的孩子变好了吗？」",
@@ -2656,9 +2526,7 @@
         "相比大型装置事件，单支艺术短片需要配合直播与线下诗歌节放大声量"
       ],
       "verified_result": "短片播放超 850 万，诗歌节直播观看 3,100 万+，全渠道触达 3.5 亿人次。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/274917.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-015",
@@ -2675,7 +2543,7 @@
         "小预算奇袭"
       ],
       "awards": [
-        "2025 数英奖 户外类金奖 + 事件/媒介/整合3银",
+        "2025 国内年度创意大奖 户外类金奖 + 事件/媒介/整合3银",
         "2026 金投赏户外金奖",
         "2025 龍璽户外类别大奖+4金"
       ],
@@ -2705,9 +2573,7 @@
         "需拿捏好「逗你玩」的幽默度与市民空欢喜的心理落差，靠顺滑跳转线上下单化解"
       ],
       "verified_result": "整体曝光 2.2 亿+，小红书自发围观 UGC 超 5,300 条，开业当日宜家京东店流量与销售额全夺家具品类 TOP1。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/346793.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-016",
@@ -2724,7 +2590,7 @@
         "非遗去土味"
       ],
       "awards": [
-        "2025 数英奖 内容营销金奖",
+        "2025 国内年度创意大奖 内容营销金奖",
         "2026 Cannes Lions Audio & Radio 银狮",
         "2026 The One Show 铜铅笔",
         "2026 ADFEST 铜莲花"
@@ -2755,9 +2621,7 @@
         "需配合扬州线下老浴室年轻化预约体验承接打卡客流"
       ],
       "verified_result": "上线 1 月「扬州敲背」社媒互动暴增 336%、提及量增 44%，斩获 2026 戛纳音频银狮与 One Show 铜铅笔。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/338281.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-017",
@@ -2774,7 +2638,7 @@
         "硬核思辨"
       ],
       "awards": [
-        "2024 数英奖 短视频金奖 + 文案金奖",
+        "2024 国内年度创意大奖 短视频金奖 + 文案金奖",
         "2025 上海国际广告奖 人文关怀金奖 + 文案金奖",
         "4A 双金"
       ],
@@ -2804,9 +2668,7 @@
         "部分评委指出整体压抑讽刺感稍重，尺度拿捏与受众精准度存在争议"
       ],
       "verified_result": "微信视频号双号赞转藏均破 10 万+（单号播放破 1,000 万），微博两日播放超 6,000 万。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/286439.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-018",
@@ -2823,7 +2685,7 @@
         "媒介多元宇宙"
       ],
       "awards": [
-        "2023 数英奖 娱乐营销金奖 + 短视频金奖",
+        "2023 国内年度创意大奖 娱乐营销金奖 + 短视频金奖",
         "2023 龍璽 最佳名人运用类别大奖+3金",
         "上海国际广告奖双金",
         "4A双金"
@@ -2852,9 +2714,7 @@
         "评委直言开篇极惊艳但后半段吐槽段子略显啰嗦，精简节奏会更犀利"
       ],
       "verified_result": "全网话题阅读 8.6 亿+，必吃节 App 搜索量飙升 500%+，朋友圈广告点击率高于均值 800%+。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/253385.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-019",
@@ -2871,7 +2731,7 @@
         "Z世代沉浸体验"
       ],
       "awards": [
-        "2023 数英奖 互动广告金奖 + 互动制作金奖",
+        "2023 国内年度创意大奖 互动广告金奖 + 互动制作金奖",
         "2023 Cannes Lions Creative Commerce 铜狮",
         "LIA 铜奖"
       ],
@@ -2899,9 +2759,7 @@
         "重技术重基建，开发周期与平台定制成本极高"
       ],
       "verified_result": "1 周线下售罄 400 万个联名汉堡，5 周吸引 1,900 万人进店、产生 43 亿+ 次互动。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/251572.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-020",
@@ -2918,7 +2776,7 @@
         "极速平视借势"
       ],
       "awards": [
-        "2026 数英奖 创意-短视频类金奖 + 营销-事件营销类金奖（数英 9.6 分）"
+        "2026 国内年度创意大奖 创意-短视频类金奖 + 营销-事件营销类金奖（行业 9.6 分）"
       ],
       "raw_brief": "山东一家烧饼店老板娘发 4 秒抖音感谢隔壁新开瑞幸带火生意获 15 万赞，极速接住这波真实民间流量。",
       "dead_constraints": [
@@ -2946,9 +2804,7 @@
         "高度依赖偶发草根热点与团队敢于现场推翻原定方案的判断力"
       ],
       "verified_result": "零投流上线 2 天播放 60 万+、自然点赞 40 万+，小红书单平台点赞破 10 万+，获封年度公关范本。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/372371.html"
-      ]
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-021",
@@ -2965,7 +2821,7 @@
         "克制性感"
       ],
       "awards": [
-        "2026 数英奖 技艺-文案类金奖 + 创意-短视频类金奖"
+        "2026 国内年度创意大奖 技艺-文案类金奖 + 创意-短视频类金奖"
       ],
       "raw_brief": "两性医药品类难以在主流平台露骨开口，七夕节点如何自然破冰并带出美团买药 1 对 1 隐私急送。",
       "dead_constraints": [
@@ -2991,10 +2847,8 @@
       "jury_critique": [
         "强情感文案需配合强隐私履约体验才能完成最终下单闭环"
       ],
-      "verified_result": "斩获 2026 数英奖文案与短视频双金，全网曝光 1.75 亿+。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/375710.html"
-      ]
+      "verified_result": "斩获 2026 国内年度创意大奖文案与短视频双金，全网曝光 1.75 亿+。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-022",
@@ -3011,7 +2865,7 @@
         "纪实自然流"
       ],
       "awards": [
-        "2025 数英奖 文案金奖 + 短片金奖 + 内容营销金奖",
+        "2025 国内年度创意大奖 文案金奖 + 短片金奖 + 内容营销金奖",
         "2025 长城奖整合营销金奖",
         "2025 龍璽双金"
       ],
@@ -3040,11 +2894,8 @@
       "jury_critique": [
         "强情绪长片需要配套商品线焕新同步承接进店转化"
       ],
-      "verified_result": "全网播放破 2 亿+，横扫 2025 数英奖三金、长城奖金奖及龍璽双金。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/348354.html",
-        "https://www.digitaling.com/articles/1489732.html"
-      ]
+      "verified_result": "全网播放破 2 亿+，横扫 2025 国内年度创意大奖三金、长城奖金奖及龍璽双金。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-023",
@@ -3061,7 +2912,7 @@
         "文化词典重释"
       ],
       "awards": [
-        "2023 数英奖 技艺-文案类金奖 + 短视频银奖",
+        "2023 国内年度创意大奖 技艺-文案类金奖 + 短视频银奖",
         "2024 上海国际广告奖 文案银奖"
       ],
       "raw_brief": "央视《大国品牌》栏目既要大国文化气度，又要让焦虑失眠的年轻人在社媒产生强烈共鸣。",
@@ -3089,11 +2940,8 @@
       "jury_critique": [
         "高度依赖顶级文案节奏与意境营造，普通品牌硬学易沦为无病呻吟"
       ],
-      "verified_result": "斩获 2023 数英奖文案金奖，在央视播出的同时打破圈层刷屏年轻人朋友圈。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/256269.html",
-        "https://www.digitaling.com/articles/967105.html"
-      ]
+      "verified_result": "斩获 2023 国内年度创意大奖文案金奖，在央视播出的同时打破圈层刷屏年轻人朋友圈。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-024",
@@ -3110,7 +2958,7 @@
         "反工业精致腔"
       ],
       "awards": [
-        "2026 数英奖 内容营销金奖 + 文案/短视频/事件营销3银"
+        "2026 国内年度创意大奖 内容营销金奖 + 文案/短视频/事件营销3银"
       ],
       "raw_brief": "在「产地溯源大片」彻底审美疲劳的背景下，让消费者真正记住蕉内「白胖棉」原料优势。",
       "dead_constraints": [
@@ -3136,10 +2984,8 @@
       "jury_critique": [
         "核心在于真实让渡话语权，若后期过度润色反而会毁掉原生质感"
       ],
-      "verified_result": "斩获 2026 数英奖内容营销金奖及三项银奖，大幅拉升商详页停留与好感。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/364363.html"
-      ]
+      "verified_result": "斩获 2026 国内年度创意大奖内容营销金奖及三项银奖，大幅拉升商详页停留与好感。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-025",
@@ -3156,7 +3002,7 @@
         "极简版式冲击"
       ],
       "awards": [
-        "2026 数英奖 创意-平面组-户外类银奖"
+        "2026 国内年度创意大奖 创意-平面组-户外类银奖"
       ],
       "raw_brief": "双 11 地铁通勤通道充斥高密度硬广，用极低理解成本证明在线设计工具 Canva 的价值。",
       "dead_constraints": [
@@ -3181,10 +3027,8 @@
       "jury_critique": [
         "属于极精准的都市白领/设计工具圈层共鸣"
       ],
-      "verified_result": "在双 11 地铁硬广洪流中引发通勤打工人自发拍照转发，获 2026 数英奖户外银奖。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/355872.html"
-      ]
+      "verified_result": "在双 11 地铁硬广洪流中引发通勤打工人自发拍照转发，获 2026 国内年度创意大奖户外银奖。",
+      "source_urls": []
     },
     {
       "id": "CASE-DOM-026",
@@ -3201,7 +3045,7 @@
         "零投流破圈"
       ],
       "awards": [
-        "2026 数英奖 创意-广告片类金奖 + 事件营销银奖"
+        "2026 国内年度创意大奖 创意-广告片类金奖 + 事件营销银奖"
       ],
       "raw_brief": "马年春节营销打破假大空合家欢套路，在零付费投流下赢得中国年轻人自然喜爱。",
       "dead_constraints": [
@@ -3228,9 +3072,7 @@
         "评委直言：洞察略偏老派，第一支最精彩但后两支略显牵强，耐克还可以更锋利"
       ],
       "verified_result": "零付费投流斩获 3.14 亿自然曝光，成为耐克中国历史观众喜爱度第一短片。",
-      "source_urls": [
-        "https://www.digitaling.com/projects/359834.html"
-      ]
+      "source_urls": []
     }
   ]
 }
